@@ -192,6 +192,8 @@ Run **`strata connect`** to see setup instructions for your tool. [Connection gu
 
 ## Help
 
+For hardware-specific setup, see [older GPUs](docs/OLDER_GPUS.md), [AMD HIP](docs/AMD_HIP.md) or [multiple GPUs](docs/MULTI_GPU.md). For a custom build, see [source installation](docs/SOURCE_INSTALL.md).
+
 [All guides](docs) · [Troubleshooting](docs/TROUBLESHOOTING.md) · [Report a bug](https://github.com/Niko1221/Strata/issues/new/choose) ·
 [Benchmarks](docs/COMMUNITY_BENCHMARKS.md) · [How it works](docs/HOW_IT_WORKS.md) · [Contribute](.github/CONTRIBUTING.md)
 
